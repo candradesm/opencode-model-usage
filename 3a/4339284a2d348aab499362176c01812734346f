@@ -1,0 +1,16 @@
+model-usage/helpers/fragments.ts
+  h_7a8558a63df459 24,51,78-84,104,108,158-163
+tests/model-usage/analyze.test.ts
+  h_7a8558a63df459 296-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "3a4339284a2d348aab499362176c01812734346f",
+  "prompts": {},
+  "humans": {
+    "h_7a8558a63df459": {
+      "author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
