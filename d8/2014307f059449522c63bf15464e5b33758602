@@ -1,0 +1,55 @@
+model-usage-server.ts
+  s_899edb61ab6222::t_6601078cd6ddaa 26-29,31,33,36-40,44,47-55,61-69,71-75
+model-usage/analyze-domain.ts
+  s_899edb61ab6222::t_d1ade4cc89ff5b 1-3,138,158,167
+model-usage/cache.ts
+  s_899edb61ab6222::t_6a290e562e9715 1-5,53-54,69,71-76,78,83,86,89,92-94,96,100-101,103-109
+model-usage/helpers/debug.ts
+  s_899edb61ab6222::t_5281ea810c0189 14-17,27-34,49-52,55-68,72,74-76,78-86,103-110
+model-usage/helpers/paths.ts
+  s_899edb61ab6222::t_d6fcb7a8d863b2 1-41
+model-usage/helpers/snapshot-store.ts
+  s_899edb61ab6222::t_261e4fbd967f7d 1-149
+model-usage/quota.ts
+  s_899edb61ab6222::t_448493e7a0e057 2,5,28-30,43,53,56,61,74,154-171,173-176,178-180,182,186-220,222,224-238,241-243
+model-usage/server-setup.ts
+  s_899edb61ab6222::t_9dcb4a714fdaea 1,4-5,20,102,147-148,151-163
+model-usage/sidebar.tsx
+  s_899edb61ab6222::t_5fbe16bff0299f 6,22,152,233-234,245-246,331,610,612
+model-usage/usage.tsx
+  s_899edb61ab6222::t_ec8e9e27cfdf22 13,51,56
+model-usage/v2/backend.ts
+  s_899edb61ab6222::t_ac7f9815e5458c 22,26
+model-usage/v2/quota-store.ts
+  s_899edb61ab6222::t_81a62fabe20b46 28,44,57,79-82,86,104-105,107-122,136-144,147,150-151,157,161,169-170,173,175-179,197-210,213-214,219,222-223,231-232,235,237-241,275,290-291,294,304,314-317,331,333
+tests/model-usage/cache.test.ts
+  s_899edb61ab6222::t_663023b97c10ac 23,26-30,39
+tests/model-usage/helpers/paths.test.ts
+  s_899edb61ab6222::t_83cfd7b64aa1eb 1-36
+tests/model-usage/helpers/snapshot-store.test.ts
+  s_899edb61ab6222::t_969b8923861866 1-99
+tests/model-usage/quota.test.ts
+  s_899edb61ab6222::t_b68c2614049e5f 182,189,196,199,206,234,260,268,275,349-363,370,466,480,483,497,616,623,626,630,633,636,649,652,664,667,674
+tests/model-usage/v2/quota-store.test.ts
+  s_899edb61ab6222::t_2ecab42ab63fb5 42,52,66-67,166,175,179-234,240-249
+tests/model-usage/v2/server-helpers.test.ts
+  s_899edb61ab6222::t_fc042fa5a6b6d9 1
+tests/model-usage/v2/support/quota-mock.ts
+  s_899edb61ab6222::t_237018da96f438 17,23,74,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d82014307f059449522c63bf15464e5b33758602",
+  "prompts": {},
+  "sessions": {
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
