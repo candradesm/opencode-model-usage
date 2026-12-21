@@ -1,0 +1,35 @@
+.agents/skills/architecture/SKILL.md
+  s_899edb61ab6222::t_c5f8af76c46a82 27,31,55-56
+.agents/skills/deploy/SKILL.md
+  s_899edb61ab6222::t_50b8dac48e853f 27-30,96-98,124
+.agents/skills/plugin-development/SKILL.md
+  s_899edb61ab6222::t_73fbc21a2b56e0 38
+.agents/skills/testing/SKILL.md
+  s_899edb61ab6222::t_813b475b38d2cb 47
+.agents/skills/wlib/SKILL.md
+  s_899edb61ab6222::t_3a3eb6345e975e 122-125,132-133
+README.md
+  s_899edb61ab6222::t_37025f000165b8 5,7,10,21,23-26,28,30-32,34-59,66,71,73,81-82,85-87,89-91,108,111,115-116,119,121,153-156,168,176-180,182-187,191-192,214-215
+docs/opencode-v1-to-v2-migration.md
+  s_899edb61ab6222::t_88655f7fed66f5 3-5,15-16,23-25
+model-usage/helpers/format.ts
+  s_899edb61ab6222::t_b4f79751ca518c 33
+tests/model-usage/helpers/cost.test.ts
+  s_899edb61ab6222::t_800349c23ba711 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a1f02184c1df1e083c3d81d869a0f2083e3215cf",
+  "prompts": {},
+  "sessions": {
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
