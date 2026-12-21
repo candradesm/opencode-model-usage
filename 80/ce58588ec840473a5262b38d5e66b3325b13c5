@@ -1,0 +1,57 @@
+model-usage/helpers/usage-accounting.ts
+  s_899edb61ab6222::t_6f7e4c45b32851 1-33
+model-usage/tui.tsx
+  s_899edb61ab6222::t_e31d09f282bb7b 23-26,36,38,40-46,51,58-59,63-64
+model-usage/usage-domain.ts
+  s_899edb61ab6222::t_22b9dc39f9fb16 6,60,67,74,85-89,127,179,437-438,446,458,467,550-551,636,642-646
+model-usage/v2/host-usage.ts
+  s_899edb61ab6222::t_c12916355f9cc4 1-152
+model-usage/v2/ledger-history.ts
+  s_899edb61ab6222::t_5dbc91a4c956ee 1-6,8-15,18-26,29-129
+model-usage/v2/ledger-sidebar-domain.ts
+  s_899edb61ab6222::t_86fcfcd54d23d8 1-37
+model-usage/v2/ledger-sidebar.tsx
+  s_899edb61ab6222::t_99277932a0693b 2,7-10,12,16-28,30-31,34-35,37-47,51-73,76
+model-usage/v2/sidebar-domain.ts
+  s_899edb61ab6222::t_8e36ccff7aa4fc 1-3,5-14,20,31-32,43
+model-usage/v2/sidebar.tsx
+  s_899edb61ab6222::t_52fe69c32446dc 19,23,26,41,161,178,221-222,241-245,251-255,269-270,272,286,311
+model-usage/v2/usage-ledger-client.ts
+  s_899edb61ab6222::t_793b3db2ef2aef 1-142
+model-usage/v2/usage-ledger-worker.ts
+  s_899edb61ab6222::t_4f443673663f32 1-272
+model-usage/v2/usage-ledger.ts
+  s_899edb61ab6222::t_a3db1f1883db83 1-165
+model-usage/v2/usage-prices.ts
+  s_899edb61ab6222::t_8f4172cc995043 1-135
+model-usage/v2/usage-view-cache.ts
+  s_899edb61ab6222::t_5580e9572dd293 1-81
+tests/model-usage/helpers/usage-accounting.test.ts
+  s_899edb61ab6222::t_d79fb13f47cb96 1-20
+tests/model-usage/v2/sidebar-component.test.ts
+  s_899edb61ab6222::t_34297f24a8295b 27,121-122,126-127,284-298,312,316-317,334-335,355,394,461-469
+tests/model-usage/v2/support/tui-setup-runner.ts
+  s_899edb61ab6222::t_879d5d48235d66 1,5-10,12-18,20-21,23,26-44,48-49,52-60,63-69,71-74
+tests/model-usage/v2/tui-setup.test.ts
+  s_899edb61ab6222::t_d3ad48c8b49958 7-8
+tests/model-usage/v2/usage-ledger-client.test.ts
+  s_899edb61ab6222::t_1ca9edb9798e89 1-82
+tests/model-usage/v2/usage-ledger.test.ts
+  s_899edb61ab6222::t_1babe0c853a01d 1-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "80ce58588ec840473a5262b38d5e66b3325b13c5",
+  "prompts": {},
+  "sessions": {
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
