@@ -1,0 +1,39 @@
+model-usage-server.ts
+  s_899edb61ab6222::t_faf7caae422cc1 28,32,34,41-52,75-82,84,86-96
+model-usage/helpers/snapshot-store.ts
+  s_899edb61ab6222::t_9eaca49d79c382 62,73,75,79,90-91
+model-usage/server-setup.ts
+  s_899edb61ab6222::t_6ea65521e7660b 40-43,46,50
+model-usage/v2/ledger-sidebar-domain.ts
+  s_899edb61ab6222::t_2bae125bf9e45b 8-9
+model-usage/v2/usage-ledger-client.ts
+  s_899edb61ab6222::t_47c39ff84abebc 27,29-30,37-42,64-65,69-79,84,97-120,148-151,156-160,173-175
+model-usage/v2/usage-ledger-worker.ts
+  s_899edb61ab6222::t_d0c0910cda88f1 30,39-44,61-62,151-156,172-173,185-188,228-229,278,280,283
+tests/model-usage/helpers/snapshot-store.test.ts
+  s_899edb61ab6222::t_c37f2b404b1cae 1,74-80,91,97-99,101,103-110,112
+tests/model-usage/helpers/usage-accounting.test.ts
+  s_899edb61ab6222::t_31360781fee048 7,43-59
+tests/model-usage/v2/family-worker.test.ts
+  s_899edb61ab6222::t_a2c5b7bf675b43 203-235
+tests/model-usage/v2/usage-ledger-client.test.ts
+  s_899edb61ab6222::t_3dc7f94c469bdd 9-10,14-15,18-19,28,40-46,77-124
+tests/model-usage/v2/usage-view-cache.test.ts
+  s_899edb61ab6222::t_fb8acb31a78963 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a0b8046730d1a0b8757d71f755d8bf04998e8f62",
+  "prompts": {},
+  "sessions": {
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
