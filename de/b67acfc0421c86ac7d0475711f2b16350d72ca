@@ -1,0 +1,35 @@
+model-usage-server.ts
+  s_22e165661ab984::t_48f10f23e1fa10 165
+model-usage/usage-domain.ts
+  s_22e165661ab984::t_b6abbeb4872a82 266
+model-usage/usage.tsx
+  s_22e165661ab984::t_4d60f79174a492 440
+model-usage/wlib
+  s_899edb61ab6222::t_9d20cade3653dd 1
+tests/tsconfig.json
+  s_899edb61ab6222::t_404abfe6c808dc 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "deb67acfc0421c86ac7d0475711f2b16350d72ca",
+  "prompts": {},
+  "sessions": {
+    "s_22e165661ab984": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d66df0b4effecZWsa67XlsaaBe",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    },
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
