@@ -1,0 +1,69 @@
+model-usage/analyze-domain.ts
+  s_899edb61ab6222::t_c4e91391892ee7 2,13,57,102,131-132,154,157,161,187-190,227,257,287-296,316,330-334,350,381,392,407-412,414,462,480-495,530-531,541,561,668-669,672,681-682
+model-usage/analyze.tsx
+  s_899edb61ab6222::t_cc31b10c47b652 23,197,200
+model-usage/db.ts
+  s_899edb61ab6222::t_ef59e24a150fe5 4,35,240-250,254-255,384,419,451-452,461,463-468,473,492,496,506,510,570,574,594,629,647,651,662
+model-usage/helpers/export/analyze.ts
+  s_899edb61ab6222::t_13119a39ad087d 20-21,30,32,39,42-43,51,55-56,59,68-78,188,190-192,200,223,238,281,297,353-355,359,362,380,387,436-437,440,446-451,465,469,488
+model-usage/helpers/fragments.ts
+  s_899edb61ab6222::t_386a86b4231aee 1,26,179
+model-usage/helpers/model-tab.ts
+  s_899edb61ab6222::t_02159271e33263 22-25
+model-usage/helpers/tokens.ts
+  s_899edb61ab6222::t_b53f08c17bd49e 18-31,36,43,90,94-99
+model-usage/tui.tsx
+  s_899edb61ab6222::t_5515770e9c703d 26,28,35,55,64-65
+model-usage/types.ts
+  s_899edb61ab6222::t_6e881cd67556a5 34,52-54,68,79,90,95
+model-usage/v2/analyze.tsx
+  s_899edb61ab6222::t_23bbc601aba53d 24,29,37,39-42,52-54,56,58,87-90,92-109,113,120-126,160-161,177-180,214-223,225,227-240,243-249,252-260,263-270,272,282-294,430,440,475,482-484,490,647,651,655-656,660-661,669,716,730,785,859,864,874
+model-usage/v2/backend.ts
+  s_899edb61ab6222::t_0cf3a415b57bbb 1,4,27,30-31,69,80
+model-usage/v2/message-adapter.ts
+  s_899edb61ab6222::t_fcc61e4d0001b2 20-21,41,90,133-137,166,202,257,261,270,276,291-292,301,405-406,431-437,439-445
+model-usage/v2/session-analysis-client.ts
+  s_899edb61ab6222::t_cabd3131962dd9 1-71
+model-usage/v2/session-analysis-worker.ts
+  s_899edb61ab6222::t_a9dac7767b97b8 2-4,7-16,18-22
+model-usage/v2/session-analysis.ts
+  s_899edb61ab6222::t_6dc73f52284dce 1-117
+model-usage/v2/usage.tsx
+  s_899edb61ab6222::t_6ad79732be7c0c 38,442
+tests/model-usage/analyze-domain.test.ts
+  s_899edb61ab6222::t_d9f6c41f27ca8f 54-67,87,125,148,195,225,245,269,304,337,370,405,443,481,513,540,562,592,609,626,644,670,690,744,768,811,827,858,888
+tests/model-usage/db.test.ts
+  s_899edb61ab6222::t_ed99edf94c6c82 765-767,787-789,799-814,1650,1990-1992,2000-2002
+tests/model-usage/helpers/debug.test.ts
+  s_899edb61ab6222::t_a9c95bec71e6b4 11-12,18,37-38,53-55,64-70,76,105,215-247,315
+tests/model-usage/helpers/export/analyze.test.ts
+  s_899edb61ab6222::t_3caf274edb3bfb 774-802
+tests/model-usage/helpers/usage-accounting.test.ts
+  s_899edb61ab6222::t_46b81a9eccb553 2-3,8,29-40
+tests/model-usage/v2/analyze-dialog.test.ts
+  s_899edb61ab6222::t_c18ad165676a23 3,17-18,21-25,27,29-32,36-37,39-40,42-43,97,99-100,205,211,249,261-281,284-287,289,291,295-296,298-299,301-304,306-308,314,343-346,348-349,354-361,379,381,399-401,404-405,417,419,426,445
+tests/model-usage/v2/backend.test.ts
+  s_899edb61ab6222::t_12962ae35e5131 202,207
+tests/model-usage/v2/family-worker.test.ts
+  s_899edb61ab6222::t_a64e8c08c79f19 6-7,10,35,79,86,111,113,121,128-129,133,142,144-202,214-215,217-220,222-223,225-228
+tests/model-usage/v2/session-analysis.test.ts
+  s_899edb61ab6222::t_a27bad2db36748 1-61
+tests/model-usage/v2/support/tui-setup-runner.ts
+  s_899edb61ab6222::t_c7c452dae29af4 35-37,42,58,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0dfd41cbd2c6bfaa0df5bd2b610d4893b0d82f41",
+  "prompts": {},
+  "sessions": {
+    "s_899edb61ab6222": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d861765d9ffe1maBbZaW2MOkrd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "cristianandrades <cristianam@ext.inditex.com>"
+    }
+  }
+}
